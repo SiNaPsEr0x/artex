@@ -802,6 +802,7 @@
   "Disabled": "已禁用",
   "Disabled automatic agent traffic binding": "已关闭 Agent 自动绑定流量",
   "Disabled noa context compaction (built-in compaction restored)": "已关闭 noa 上下文压缩（恢复内置压缩）",
+  "Discard unsaved changes?": "放弃未保存的更改？",
   "Discovery time": "发现时间",
   "Discovery time currently ascending, click to toggle sort direction": "发现时间当前为升序，点击切换排序方向",
   "Discovery time currently descending, click to toggle sort direction": "发现时间当前为降序，点击切换排序方向",
@@ -2912,5 +2913,17 @@
   "Traffic older than {days} days will be deleted": "超过 {days} 天的流量将被删除",
   "Deleted {count} traffic records older than the retention window": "已删除 {count} 条超过保留期的流量记录",
   "Prune failed: {error}": "清理失败：{error}",
-  "Pruning…": "清理中…"
+  "Pruning…": "清理中…",
+  "Dreamer candidates": "Dreamer 候选信息",
+  "Display only. These candidates are not supplied to the planner or task tools.": "仅供查看。这些候选信息不会提供给规划器或任务工具。",
+  "Could not load Dreamer candidates. Reload to retry.": "无法加载 Dreamer 候选信息，请重新加载。",
+  "No Dreamer candidates yet.": "暂无 Dreamer 候选信息。",
+  "Inferred connection": "推断关联",
+  "Recovered observation": "补充发现",
+  "Information gap": "信息缺口",
+  "Source snapshots": "来源快照",
+  "Original excerpt": "原始摘录",
+  "Source unavailable": "来源不可用",
+  "Older candidates": "更早的候选信息",
+  "Activity": "活动"
 }

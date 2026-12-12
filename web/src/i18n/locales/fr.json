@@ -802,6 +802,7 @@
   "Disabled": "Désactivé",
   "Disabled automatic agent traffic binding": "Association automatique du trafic aux agents désactivée",
   "Disabled noa context compaction (built-in compaction restored)": "Compaction de contexte noa désactivée (compaction intégrée rétablie)",
+  "Discard unsaved changes?": "Abandonner les modifications non enregistrées ?",
   "Discovery time": "Date de découverte",
   "Discovery time currently ascending, click to toggle sort direction": "Date de découverte actuellement en ordre croissant, cliquez pour inverser le sens du tri",
   "Discovery time currently descending, click to toggle sort direction": "Date de découverte actuellement en ordre décroissant, cliquez pour inverser le sens du tri",
@@ -2912,5 +2913,17 @@
   "Traffic older than {days} days will be deleted": "Le trafic de plus de {days} jours sera supprimé",
   "Deleted {count} traffic records older than the retention window": "{count} enregistrements de trafic plus anciens que la fenêtre de rétention supprimés",
   "Prune failed: {error}": "Échec de la purge : {error}",
-  "Pruning…": "Purge en cours…"
+  "Pruning…": "Purge en cours…",
+  "Dreamer candidates": "Candidats Dreamer",
+  "Display only. These candidates are not supplied to the planner or task tools.": "Affichage uniquement. Ces candidats ne sont pas transmis au planificateur ni aux outils de tâche.",
+  "Could not load Dreamer candidates. Reload to retry.": "Impossible de charger les candidats Dreamer. Rechargez pour réessayer.",
+  "No Dreamer candidates yet.": "Aucun candidat Dreamer pour le moment.",
+  "Inferred connection": "Lien déduit",
+  "Recovered observation": "Observation retrouvée",
+  "Information gap": "Information manquante",
+  "Source snapshots": "Instantanés des sources",
+  "Original excerpt": "Extrait original",
+  "Source unavailable": "Source indisponible",
+  "Older candidates": "Candidats plus anciens",
+  "Activity": "Activité"
 }
