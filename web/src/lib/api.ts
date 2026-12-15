@@ -65,6 +65,7 @@ import type {
   InterceptRule,
   JudgeConfig,
   JudgeUsage,
+  LLMModelLimits,
   LLMPoolStatus,
   LLMProfile,
   LLMRecordDetail,
@@ -531,7 +532,7 @@ export const api = {
       pct: number | null;
       by_type: { type: string; total: number; tested: number }[];
       // coverage ledger (absent when the feature is off): gaps = open items; an unexamined class is never clean
-      gaps?: { kind: string; surface?: string; risk_area: string }[];
+      gaps?: { kind: string; surface?: string; risk_area: string; vector?: string }[];
       completeness?: { complete: boolean; state: string; caveat: string };
       frontier?: CoverageFrontierReport;
     }>(`/tasks/${id}/coverage`),
@@ -1380,7 +1381,7 @@ export const api = {
   llmRetryPolicy: () => get<LLMRetryPolicy>("/llm/retry-policy"),
   saveLLMRetryPolicy: (p: LLMRetryPolicy) => post<LLMRetryPolicy>("/llm/retry-policy", p),
   fetchLLMModels: (provider: string, base_url: string, api_key: string, proxy = "", profile_id?: number) =>
-    post<{ ok: boolean; error?: string; models?: string[] }>("/llm/models", {
+    post<{ ok: boolean; error?: string; models?: string[]; limits?: Record<string, LLMModelLimits> }>("/llm/models", {
       provider,
       base_url,
       api_key,
